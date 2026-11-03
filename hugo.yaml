@@ -1,5 +1,6 @@
 baseURL: "https://notes.starryreverie.cc"
-languageCode: zh-cn
+language:
+  - locale: zh-cn
 title: Notes
 theme: hextra
 hasCJKLanguage: true
