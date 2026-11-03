@@ -33,17 +33,8 @@
             packages = [
               pkgs.hugo
               pkgs.just
-              pkgs.markdownlint-cli
               pkgs.nixfmt
               pkgs.nixfmt-tree
-              pkgs.pandoc
-              pkgs.poppler-utils
-              (pkgs.python3.withPackages (pypkgs: [
-                pypkgs.pymupdf
-                pypkgs.pytesseract
-                pypkgs.pdf2image
-              ]))
-              pkgs.tesseract
             ];
           };
         };
