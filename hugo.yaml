@@ -34,3 +34,13 @@ markup:
           block: [['$$', '$$']]
           inline: [['$', '$']]
         enable: true
+
+outputs:
+  home:
+    - html
+  section:
+    - html
+  taxonomy:
+    - html
+  term:
+    - html
